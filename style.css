@@ -1,0 +1,60 @@
+* ::after ::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-style: italic;
+}
+body{
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+    overflow-x:hidden
+}
+.form-quizz{
+    width: 100%;
+    margin:0 auto;
+}
+.quizz-box{
+    padding: 10px;
+    box-shadow: 0 0px 8px #333;
+    width: 550px;
+    margin: 10px auto;
+} 
+form button[type="submit"]{
+    padding: 10px 20px;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: 700;
+    font-style: italic;
+    box-shadow: 0 2px 5px #000 ;
+    display: block;
+    margin: 20px auto;
+}
+.annonce{
+    width: 70%;
+    padding: 30px;
+    background-color: rgba(0, 255, 255, 0.421);
+    margin: 20px auto;
+
+}
+.annonce p{
+    color:red;
+}
+.echec{
+    background-color: red;
+    animation: echoue .5s;
+}
+
+@keyframes echoue{
+    0%{transform:translateX(0px)}
+    33%{transform:translateX(15px)}
+    66%{transform:translateX(-15px)}
+    100%{transform:translateX(0px)}
+}
+.reussit{
+    background-color: greenyellow;
+}
